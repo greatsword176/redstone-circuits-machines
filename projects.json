@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "id": "tnt-cannon",
+    "title": "TNT cannon",
+    "date": "2026-12-31",
+    "type": "Trap",
+    "status": "Working",
+    "edition": "Bedrock",
+    "version": "26.4.1",
+    "size": "6 * 3 * 4",
+    "description": "Launches TNT that explodes on target.",
+    "how": "First, dispensers dispense propulsion TNT from the click of a button, and then 4 repeaters set to 4 ticks ensure that the projectile TNT drops at exactly the right time for desired explosion timing.",
+    "problems": "At first the TNT exploded almost instantly after launching, but 3 more repeaters did the job.",
+    "media": [
+      {
+        "type": "image",
+        "src": "media/tnt-cannon/mycjcssd-1.webp",
+        "caption": "cannon after launching"
+      },
+      {
+        "type": "video",
+        "parts": [
+          "media/tnt-cannon/mycjcssd-2-part-1.bin",
+          "media/tnt-cannon/mycjcssd-2-part-2.bin",
+          "media/tnt-cannon/mycjcssd-2-part-3.bin"
+        ],
+        "size": 43495602,
+        "mime": "video/mp4",
+        "poster": "media/tnt-cannon/mycjcssd-2-poster.jpg",
+        "caption": "see the cannon in action!"
+      }
+    ],
+    "steps": [],
+    "tutorialVideo": null,
+    "created": "2027-01-01T05:11:53.534Z"
+  }
+]
